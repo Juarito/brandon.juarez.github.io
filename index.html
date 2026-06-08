@@ -1,521 +1,1067 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brandon Juarez - Web Developer</title>
+    <link rel="stylesheet" type="text/css" href="styles/styles.css" />
+    <link rel="stylesheet" type="text/css" href="styles/nav.css" />
+    <link rel="stylesheet" type="text/css" href="styles/card.css" />
+    <link rel="stylesheet" type="text/css" href="styles/gallery.css" />
+    <link rel="stylesheet" type="text/css" href="styles/table.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <script src="js/main.js"></script>
+  </head>
 
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Brandon Juarez - Web Developer</title>
-  <link rel="stylesheet" type="text/css" href="styles/styles.css" />
-  <link rel="stylesheet" type="text/css" href="styles/nav.css" />
-  <link rel="stylesheet" type="text/css" href="styles/card.css" />
-  <link rel="stylesheet" type="text/css" href="styles/gallery.css" />
-  <link rel="stylesheet" type="text/css" href="styles/table.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
-  <script src="js/main.js"></script>
-</head>
+  <body>
+    <header>
+      <nav id="horizontal_nav">
+        <ul id="nav">
+          <li id="invisible_icon">
+            <a href="javascript:void(0);" class="icon" onclick="toggleMenu()">
+              <i class="fa fa-bars"></i>
+            </a>
+          </li>
+          <li class="notIcon hidden">
+            <a
+              href="index.html"
+              class="navLink orangeHover"
+              onclick="toggleMenu()"
+              >About Me</a
+            >
+          </li>
+          <li class="notIcon hidden">
+            <a href="#skills" class="navLink orangeHover" onclick="toggleMenu()"
+              >Skills</a
+            >
+          </li>
+          <li class="notIcon hidden">
+            <a
+              href="#education"
+              class="navLink orangeHover"
+              onclick="toggleMenu()"
+              >Education</a
+            >
+          </li>
+          <li class="notIcon hidden">
+            <a href="#resume" class="navLink orangeHover" onclick="toggleMenu()"
+              >Resume</a
+            >
+          </li>
+          <li class="notIcon hidden">
+            <a
+              href="#projects"
+              class="navLink orangeHover"
+              onclick="toggleMenu()"
+              >Projects</a
+            >
+          </li>
+          <li class="notIcon hidden">
+            <a
+              href="#contact"
+              class="navLink orangeHover"
+              onclick="toggleMenu()"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <div id="hero">
+        <img
+          src="images/Website Resume banner 1200x675 just pic.jpg"
+          alt="This is an image of the head of a man in a computer screen."
+        />
+      </div>
+    </header>
+    <div id="wrapper">
+      <section id="aboutMe" class="widthSetter">
+        <div class="center">
+          <h1>About Me</h1>
+          <br />
+        </div>
+        <article>
+          <h2>I am Brandon Juarez</h2>
 
-<body>
+          <p>
+            I am an Information Technology and Computer Information Systems
+            student at DeVry University with a strong interest in web
+            development, networking, and cybersecurity. I have completed a
+            Website Development Certificate and a Programming Essentials
+            Certificate while maintaining a 4.0 GPA. I am also a member of Alpha
+            Chi, which reflects the effort and discipline I have put into my
+            education.
+          </p>
 
-  <header>
-    <nav id="horizontal_nav">
-      <ul id="nav">
-        <li id="invisible_icon"><a href="javascript:void(0);" class="icon" onclick="toggleMenu()">
-            <i class="fa fa-bars"></i>
-          </a></li>
-        <li class="notIcon hidden">
-          <a href="index.html" class="navLink orangeHover" onclick="toggleMenu()">About Me</a>
-        </li>
-        <li class="notIcon hidden"><a href="#skills" class="navLink orangeHover" onclick="toggleMenu()">Skills</a>
-        </li>
-        <li class="notIcon hidden">
-          <a href="#education" class="navLink orangeHover" onclick="toggleMenu()">Education</a>
-        </li>
-        <li class="notIcon hidden">
-          <a href="#projects" class="navLink orangeHover" onclick="toggleMenu()">Projects</a>
-        </li>
-        <li class="notIcon hidden"><a href="#contact" class="navLink orangeHover" onclick="toggleMenu()">Contact</a>
-        </li>
-      </ul>
-    </nav>
-    <div id="hero">
-      <img src="images/Website Resume banner 1200x675 just pic.jpg"
-        alt="This is an image of the head of a man in a computer screen." />
+          <p>
+            My personal brand is built around practical problem solving. I come
+            from a hands-on technical background where troubleshooting,
+            patience, and attention to detail matter every day. That experience
+            carries over into how I approach technology. I like to understand
+            how things work, identify what is not working, and build solutions
+            that are useful, organized, and reliable.
+          </p>
+
+          <p>
+            My current career goal is to keep growing into technical roles that
+            combine web development, IT support, networking, and eventually
+            cybersecurity. I am especially interested in work that allows me to
+            solve real problems, keep learning, and build systems that are
+            secure, user-friendly, and dependable.
+          </p>
+
+          <p>
+            Outside of school and technology, music has been a major part of my
+            life since I started playing guitar at age 11. I also enjoy hands-on
+            creative work, graphic design, building things, and spending time
+            with my three dogs. Those interests are part of who I am, but
+            professionally, they all connect back to the same thing: I like
+            creating, improving, and figuring things out.
+          </p>
+        </article>
+      </section>
+      <section id="skills">
+        <h1 class="center">Skills</h1>
+        <br />
+        <div class="skillsCard">
+          <img src="icons/html5.svg" alt="This is an icon of HTML" />
+          <p class="center">HTML</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/css3.svg" alt="This is an icon of CSS" />
+          <p class="center">Css</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/js.svg" alt="This is an icon of Adobe JavaScript" />
+          <p class="center">JavaScript</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/jq.svg" alt="This is an icon of Adobe jQuery" />
+          <p class="center">jQuery</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/sql.svg" alt="This is an icon of SQL" />
+          <p class="center">SQL</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/mysql.svg" alt="This is an icon of MySQL" />
+          <p class="center">MySQL</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/php.svg" alt="This is an icon of PHP" />
+          <p class="center">PHP</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/gh.svg" alt="This is an icon of GitHub" />
+          <p class="center">GitHub</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/ps.svg" alt="This is an icon of Photoshop" />
+          <p class="center">Photoshop</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/ai.svg" alt="This is an icon of Adobe Illustrator" />
+          <p class="center">Illustrator</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/xd.svg" alt="This is an icon of Adobe XD" />
+          <p class="center"><span class="singleLine">Adobe XD</span></p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/an.svg" alt="This is an icon of Adobe Animate" />
+          <p class="center">Animate</p>
+        </div>
+        <div class="skillsCard">
+          <img src="icons/id.svg" alt="This is an icon of Adobe InDesign" />
+          <p class="center">InDesign</p>
+        </div>
+      </section>
+      <section id="education" class="widthSetter">
+        <div class="center">
+          <h1 class="marginTopJump">Education</h1>
+        </div>
+        <br />
+
+        <article>
+          <h1 class="center">Website Development Certificate</h1>
+          <br />
+          <div class="center">
+            <p>College: DeVry University</p>
+            <p>Status: Completed</p>
+            <p>GPA: 4.0</p>
+            <p>
+              <a
+                href="https://www.parchment.com/u/s/vDYF"
+                class="navLink orangeHover"
+                ><span class="singleLine">Click Here</span></a
+              >
+              to view certification.
+            </p>
+            <p>
+              This certificate helped me build a stronger foundation in
+              front-end design, responsive web development, digital imaging,
+              database concepts, scripting, and dynamic website development. It
+              also gave me practical experience creating web pages that are
+              organized, usable, and designed for real users.
+            </p>
+          </div>
+        </article>
+        <br />
+        <br />
+
+        <article>
+          <h1 class="center">Programming Essentials Certificate</h1>
+          <br />
+          <div class="center">
+            <p>College: DeVry University</p>
+            <p>Status: Completed</p>
+            <p>GPA: 4.0</p>
+            <p>
+              This certificate helped strengthen my foundation in programming
+              logic, problem solving, and software development concepts. It also
+              gave me more experience thinking through how code is structured,
+              tested, and improved.
+            </p>
+          </div>
+        </article>
+        <br />
+        <br />
+        <article>
+          <h1 class="center">
+            Associate of Applied Science: Information Technology & Networking
+          </h1>
+          <br />
+          <div class="center">
+            <p>College: DeVry University</p>
+            <p>Status: In Progress</p>
+            <p>GPA: 4.0</p>
+          </div>
+          <p>
+            My associate degree program is helping me build a stronger
+            foundation in information technology, networking, operating systems,
+            programming, digital devices, and technical troubleshooting. This
+            program connects well with my hands-on background because I have
+            always liked figuring out how systems work and how to fix problems
+            when something is not working the way it should.
+          </p>
+        </article>
+        <article>
+          <h1 class="center">
+            Bachelor's Degree: Computer Information Systems
+          </h1>
+          <br />
+          <div class="center">
+            <p>College: DeVry University</p>
+            <p>Status: In Progress</p>
+            <p>Specialization: Web Development and Administration</p>
+            <p>GPA: 4.0</p>
+          </div>
+          <p>
+            My bachelor's program is helping me build a stronger understanding
+            of computer information systems, web development, administration,
+            databases, networking, and the way technology supports
+            organizations. My long-term goal is to move into technical work that
+            combines web development, IT support, networking, and cybersecurity.
+          </p>
+        </article>
+        <br />
+        <br />
+
+        <article>
+          <h1 class="center">Academic Recognition</h1>
+          <br />
+          <div class="center">
+            <p>Member: Alpha Chi National College Honor Society</p>
+            <p>Current GPA: 4.0</p>
+          </div>
+          <p>
+            Being part of Alpha Chi represents the academic discipline I have
+            built while returning to school and working toward a career in
+            technology. I take my education seriously because I see it as more
+            than just earning a degree. It is part of building a better
+            professional future.
+          </p>
+        </article>
+      </section>
+
+      <section id="resume" class="widthSetter">
+        <div class="center">
+          <h1 class="marginTopJump">Resume Highlights</h1>
+        </div>
+        <br />
+
+        <article>
+          <h1 class="center">Professional Summary</h1>
+          <br />
+          <p>
+            I am a hands-on technical worker and IT student with experience in
+            manufacturing, mechanical troubleshooting, hydraulics, pneumatics,
+            welding, web development, and programming. My background combines
+            real-world problem solving with formal training in information
+            technology, networking, and computer information systems. I am
+            working toward a career path that connects my mechanical experience
+            with technology, IT support, web development, networking, and
+            cybersecurity.
+          </p>
+        </article>
+
+        <br />
+        <br />
+
+        <article>
+          <h1 class="center">Current Experience</h1>
+          <br />
+          <div class="center">
+            <p><strong>Builder Assembler</strong></p>
+            <p>Altec | 11/2025 - Present</p>
+          </div>
+          <p>
+            In my current role at Altec, I build and assemble truck components
+            and work with hydraulic-related systems. My work includes reading
+            instructions, using hand and power tools, installing parts and
+            hardware, and paying close attention to accuracy, safety, and
+            production quality. This role continues to build my troubleshooting
+            mindset and strengthens my ability to work with technical systems in
+            a real manufacturing environment.
+          </p>
+        </article>
+
+        <br />
+        <br />
+
+        <article>
+          <h1 class="center">Previous Maintenance Experience</h1>
+          <br />
+          <div class="center">
+            <p><strong>Value Added Maintenance Mechanic</strong></p>
+            <p>Triumph Foods | 05/2025 - 10/2025</p>
+            <p><strong>Sanitation Maintenance Mechanic</strong></p>
+            <p>Triumph Foods | 12/2024 - 05/2025</p>
+          </div>
+          <p>
+            My maintenance experience included troubleshooting mechanical,
+            hydraulic, pneumatic, and electrical issues in a production
+            environment. I worked on conveyors, motors, gearboxes, air valves,
+            equipment repairs, welding, fabrication, preventive maintenance, and
+            production startup support. That experience taught me how to stay
+            calm under pressure, diagnose problems quickly, and make repairs
+            that keep equipment and people moving.
+          </p>
+        </article>
+
+        <br />
+        <br />
+
+        <article>
+          <h1 class="center">Technical Skills</h1>
+          <br />
+          <p>
+            My technical skills include HTML, CSS, JavaScript, PHP, SQL, MySQL,
+            Python, GitHub, Visual Studio, Microsoft Office, Adobe Creative
+            Cloud, Photoshop, Illustrator, CorelDRAW, mechanical
+            troubleshooting, hydraulics, pneumatics, pumps, motors, gearboxes,
+            welding equipment, precision tools, forklifts, and aerial lifts.
+          </p>
+        </article>
+
+        <br />
+        <br />
+
+        <article>
+          <h1 class="center">Career Direction</h1>
+          <br />
+          <p>
+            My goal is to keep building toward technical roles that use both my
+            hands-on troubleshooting background and my education in IT and
+            computer information systems. I am especially interested in IT
+            support, web development, networking, and cybersecurity because
+            those areas reward problem solving, attention to detail, and the
+            ability to keep learning as technology changes.
+          </p>
+        </article>
+      </section>
+      <section id="projects">
+        <br />
+        <h1 class="center">Notable Projects:</h1>
+        <article>
+          <br />
+          <div id="CEIS101FinalProject" class="center">
+            <div class="gallery-container" id="gallery1-container">
+              <p>
+                CEIS101-The Internet of Things Final Project.
+                <button class="showGalleryBtn" data-target="#gallery1">
+                  Show Project
+                </button>
+              </p>
+              <div id="gallery1" class="gallery gone">
+                <div class="gallery-inner">
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide1.JPG"
+                    alt="Slide 1"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide2.JPG"
+                    alt="Slide 2"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide3.JPG"
+                    alt="Slide 3"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide4.JPG"
+                    alt="Slide 4"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide5.JPG"
+                    alt="Slide 5"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide6.JPG"
+                    alt="Slide 6"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide7.JPG"
+                    alt="Slide 7"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide8.JPG"
+                    alt="Slide 8"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide9.JPG"
+                    alt="Slide 9"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide10.JPG"
+                    alt="Slide 10"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide11.JPG"
+                    alt="Slide 11"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide12.JPG"
+                    alt="Slide 12"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide13.JPG"
+                    alt="Slide 13"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide14.JPG"
+                    alt="Slide 14"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide15.JPG"
+                    alt="Slide 15"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide16.JPG"
+                    alt="Slide 16"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide17.JPG"
+                    alt="Slide 17"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide18.JPG"
+                    alt="Slide 18"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide19.JPG"
+                    alt="Slide 19"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide20.JPG"
+                    alt="Slide 20"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide21.JPG"
+                    alt="Slide 21"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide22.JPG"
+                    alt="Slide 22"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide23.JPG"
+                    alt="Slide 23"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide24.JPG"
+                    alt="Slide 24"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide25.JPG"
+                    alt="Slide 25"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide26.JPG"
+                    alt="Slide 26"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide27.JPG"
+                    alt="Slide 27"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide28.JPG"
+                    alt="Slide 28"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide29.JPG"
+                    alt="Slide 29"
+                  />
+                  <img
+                    src="images/CEIS101 Final Project Juarez/Slide30.JPG"
+                    alt="Slide 30"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="CEIS106FinalProject" class="center">
+            <div class="gallery-container" id="gallery2-container">
+              <p>
+                CEIS106-Introduction to Operating Systems Final Project.
+                <button class="showGalleryBtn" data-target="#gallery2">
+                  Show Project
+                </button>
+              </p>
+              <div id="gallery2" class="gallery gone">
+                <div class="gallery-inner">
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide1.JPG"
+                    alt="Slide 1"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide2.JPG"
+                    alt="Slide 2"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide3.JPG"
+                    alt="Slide 3"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide4.JPG"
+                    alt="Slide 4"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide5.JPG"
+                    alt="Slide 5"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide6.JPG"
+                    alt="Slide 6"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide7.JPG"
+                    alt="Slide 7"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide8.JPG"
+                    alt="Slide 8"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide9.JPG"
+                    alt="Slide 9"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide10.JPG"
+                    alt="Slide 10"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide11.JPG"
+                    alt="Slide 11"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide12.JPG"
+                    alt="Slide 12"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide13.JPG"
+                    alt="Slide 13"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide14.JPG"
+                    alt="Slide 14"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide15.JPG"
+                    alt="Slide 15"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide16.JPG"
+                    alt="Slide 16"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide17.JPG"
+                    alt="Slide 17"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide18.JPG"
+                    alt="Slide 18"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide19.JPG"
+                    alt="Slide 19"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide20.JPG"
+                    alt="Slide 20"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide21.JPG"
+                    alt="Slide 21"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide22.JPG"
+                    alt="Slide 22"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide23.JPG"
+                    alt="Slide 23"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide24.JPG"
+                    alt="Slide 24"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide25.JPG"
+                    alt="Slide 25"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide26.JPG"
+                    alt="Slide 26"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide27.JPG"
+                    alt="Slide 27"
+                  />
+                  <img
+                    src="images/CEIS106 Final Course Project Brandon Juarez/Slide28.JPG"
+                    alt="Slide 28"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="CEIS110FinalProject" class="center">
+            <div class="gallery-container" id="gallery3-container">
+              <p>
+                CEIS110-Introduction to Programming Final Project
+                <button class="showGalleryBtn" data-target="#gallery3">
+                  Show Project
+                </button>
+              </p>
+              <div id="gallery3" class="gallery gone">
+                <div class="gallery-inner">
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide1.JPG"
+                    alt="Slide 1"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide2.JPG"
+                    alt="Slide 2"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide3.JPG"
+                    alt="Slide 3"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide4.JPG"
+                    alt="Slide 4"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide5.JPG"
+                    alt="Slide 5"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide6.JPG"
+                    alt="Slide 6"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide7.JPG"
+                    alt="Slide 7"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide8.JPG"
+                    alt="Slide 8"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide9.JPG"
+                    alt="Slide 9"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide10.JPG"
+                    alt="Slide 10"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide11.JPG"
+                    alt="Slide 11"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide12.JPG"
+                    alt="Slide 12"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide13.JPG"
+                    alt="Slide 13"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide14.JPG"
+                    alt="Slide 14"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide15.JPG"
+                    alt="Slide 15"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide16.JPG"
+                    alt="Slide 16"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide17.JPG"
+                    alt="Slide 17"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide18.JPG"
+                    alt="Slide 18"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide19.JPG"
+                    alt="Slide 19"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide20.JPG"
+                    alt="Slide 20"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide21.JPG"
+                    alt="Slide 21"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide22.JPG"
+                    alt="Slide 22"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide23.JPG"
+                    alt="Slide 23"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide24.JPG"
+                    alt="Slide 24"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide25.JPG"
+                    alt="Slide 25"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide26.JPG"
+                    alt="Slide 26"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide27.JPG"
+                    alt="Slide 27"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide28.JPG"
+                    alt="Slide 28"
+                  />
+                  <img
+                    src="images/CEIS110 Course Final Project Juarez/Slide29.JPG"
+                    alt="Slide 29"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="CEIS114FinalProject" class="center">
+            <div class="gallery-container" id="gallery4-container">
+              <p>
+                CEIS114-Introduction to Digital Devices Final Project
+                <button class="showGalleryBtn" data-target="#gallery4">
+                  Show Project
+                </button>
+              </p>
+              <div id="gallery4" class="gallery gone">
+                <div class="gallery-inner">
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide1.JPG"
+                    alt="Slide 1"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide2.JPG"
+                    alt="Slide 2"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide3.JPG"
+                    alt="Slide 3"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide4.JPG"
+                    alt="Slide 4"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide5.JPG"
+                    alt="Slide 5"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide6.JPG"
+                    alt="Slide 6"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide7.JPG"
+                    alt="Slide 7"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide8.JPG"
+                    alt="Slide 8"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide9.JPG"
+                    alt="Slide 9"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide10.JPG"
+                    alt="Slide 10"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide11.JPG"
+                    alt="Slide 11"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide12.JPG"
+                    alt="Slide 12"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide13.JPG"
+                    alt="Slide 13"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide14.JPG"
+                    alt="Slide 14"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide15.JPG"
+                    alt="Slide 15"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide16.JPG"
+                    alt="Slide 16"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide17.JPG"
+                    alt="Slide 17"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide18.JPG"
+                    alt="Slide 18"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide19.JPG"
+                    alt="Slide 19"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide20.JPG"
+                    alt="Slide 20"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide21.JPG"
+                    alt="Slide 21"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide22.JPG"
+                    alt="Slide 22"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide23.JPG"
+                    alt="Slide 23"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide24.JPG"
+                    alt="Slide 24"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide25.JPG"
+                    alt="Slide 25"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide26.JPG"
+                    alt="Slide 26"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide27.JPG"
+                    alt="Slide 27"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide28.JPG"
+                    alt="Slide 28"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide29.JPG"
+                    alt="Slide 29"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide30.JPG"
+                    alt="Slide 30"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide31.JPG"
+                    alt="Slide 31"
+                  />
+                  <img
+                    src="images/CEIS114 Course Final Project Juarez/Slide32.JPG"
+                    alt="Slide 32"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="CEIS150FinalProject" class="center">
+            <div class="gallery-container" id="gallery5-container">
+              <p>
+                CEIS150-Programming with Objects
+                <button class="showGalleryBtn" data-target="#gallery5">
+                  Show Project
+                </button>
+              </p>
+              <div id="gallery5" class="gallery gone">
+                <div class="gallery-inner">
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide1.JPG"
+                    alt="Slide 1"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide2.JPG"
+                    alt="Slide 2"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide3.JPG"
+                    alt="Slide 3"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide4.JPG"
+                    alt="Slide 4"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide5.JPG"
+                    alt="Slide 5"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide6.JPG"
+                    alt="Slide 6"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide7.JPG"
+                    alt="Slide 7"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide8.JPG"
+                    alt="Slide 8"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide9.JPG"
+                    alt="Slide 9"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide10.JPG"
+                    alt="Slide 10"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide11.JPG"
+                    alt="Slide 11"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide12.JPG"
+                    alt="Slide 12"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide13.JPG"
+                    alt="Slide 13"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide14.JPG"
+                    alt="Slide 14"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide15.JPG"
+                    alt="Slide 15"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide16.JPG"
+                    alt="Slide 16"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide17.JPG"
+                    alt="Slide 17"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide18.JPG"
+                    alt="Slide 18"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide19.JPG"
+                    alt="Slide 19"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide20.JPG"
+                    alt="Slide 20"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide21.JPG"
+                    alt="Slide 21"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide22.JPG"
+                    alt="Slide 22"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide23.JPG"
+                    alt="Slide 23"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide24.JPG"
+                    alt="Slide 24"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide25.JPG"
+                    alt="Slide 25"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide26.JPG"
+                    alt="Slide 26"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide27.JPG"
+                    alt="Slide 27"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide28.JPG"
+                    alt="Slide 28"
+                  />
+                  <img
+                    src="images/CEIS150 Course Final Project Juarez/Slide29.JPG"
+                    alt="Slide 29"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+      <section id="contact">
+        <div class="center">
+          <h1 class="center">Contact info</h1>
+          <br />
+          <p>Phone: 816-294-3541</p>
+          <p>email: juarezb312@gmail.com</p>
+        </div>
+      </section>
+      <footer>
+        <p>Copyright © 2024 All Rights Reserved</p>
+      </footer>
     </div>
-  </header>
-  <div id="wrapper">
-    <section id="aboutMe" class="widthSetter">
-      <div class="center">
-        <h1>About Me</h1>
-        <br />
-      </div>
-      <article>
-        <h2>I am Brandon Juarez</h2>
-        <p>
-          Hi, I'm a dedicated and passionate web developer currently pursuing an
-          Associate's degree in Information Technology & Networking at DeVry University.
-          With a certificate in Website Development already under my belt,
-          I am committed to building innovative and efficient web solutions.
-
-        </p>
-        <p>
-          My goal is to become a full-stack web developer with a strong foundation in IT and networking. I aim to apply
-          my
-          skills to build innovative web applications that are not only user-friendly but also secure and efficient. I
-          am
-          particularly interested in projects that involve modern web technologies and provide real-world solutions.
-        </p>
-        <p>
-          Outside of my professional pursuits in web development and IT, I have a rich and varied set of hobbies and
-          interests. I have been playing the guitar since I was 11 years old, making it a passion I've enjoyed for 36
-          years. Music continues to be a significant part of my life, and I also enjoy playing the drums. My love for
-          the outdoors takes me to amusement parks, with Worlds of Fun being a particular favorite. I find great joy in
-          playing disc golf and spending time on the water. When I'm not outside, you can often find me engaged in video
-          games or working on various DIY projects. I love building and fixing things, leveraging my extensive
-          collection of tools, including a laser engraver. My two awesome dogs keep me company through all these activities.
-          Currently, I work as a maintenance mechanic at a pork processing factory, a role that aligns with my knack for
-          troubleshooting and repairing. Whether it's enjoying a day at the park or tinkering with a new project, I
-          always
-          find a way to balance work and school with my diverse hobbies.
-        </p>
-      </article>
-    </section>
-    <section id="skills">
-      <h1 class="center">Skills</h1>
-      <br>
-      <div class="skillsCard">
-        <img src="icons/html5.svg" alt="This is an icon of HTML" />
-        <p class="center">HTML</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/css3.svg" alt="This is an icon of CSS" />
-        <p class="center">Css</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/js.svg" alt="This is an icon of Adobe JavaScript" />
-        <p class="center">JavaScript</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/jq.svg" alt="This is an icon of Adobe jQuery" />
-        <p class="center">jQuery</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/sql.svg" alt="This is an icon of SQL" />
-        <p class="center">SQL</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/mysql.svg" alt="This is an icon of MySQL" />
-        <p class="center">MySQL</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/php.svg" alt="This is an icon of PHP" />
-        <p class="center">PHP</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/gh.svg" alt="This is an icon of GitHub" />
-        <p class="center">GitHub</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/ps.svg" alt="This is an icon of Photoshop" />
-        <p class="center">Photoshop</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/ai.svg" alt="This is an icon of Adobe Illustrator" />
-        <p class="center">Illustrator</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/xd.svg" alt="This is an icon of Adobe XD" />
-        <p class="center"><span class="singleLine">Adobe XD</span></p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/an.svg" alt="This is an icon of Adobe Animate" />
-        <p class="center">Animate</p>
-      </div>
-      <div class="skillsCard">
-        <img src="icons/id.svg" alt="This is an icon of Adobe InDesign" />
-        <p class="center">InDesign</p>
-      </div>
-    </section>
-    <section id="education" class="widthSetter">
-      <div class="center">
-        <h1 class="marginTopJump">Education</h1>
-      </div>
-      <br />
-
-      <article>
-        <h1 class="center">Website Development Certificate</h1>
-        <br />
-        <div class="center">
-          <p>College: DeVry University</p>
-          <p>Status: Completed</p>
-          <p>GPA: 4.0</p>
-          <p><a href="https://www.parchment.com/u/s/vDYF" class="navLink orangeHover"><span class="singleLine">Click
-              Here</span></a> to view certification.</p>
-        </div>
-        <div class="center">
-          <table>
-            <caption align="bottom"></caption>
-            <colgroup>
-              <col class="class" />
-              <col class="grade" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th scope="col">Class</th>
-                <th scope="col">Grade</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td scope="col">
-                  WGD216-Digital Imaging Fundamentals
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  WGD229-Information Design
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  CIS363B-Web Interface Design w/Lab
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  WGD242-Advanced Web Design
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  WGD251-Responsive Web Design
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  CEIS236-Database Systems & Programming Fundamentals
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  WBG310-Interactive Web Page Scripting
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  WBG340-Programming Multimedia for the Web w/Lab
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  SBE330-Creativity Innovation and New Product
-                  Development
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  WBG410-Dynamic Website Development w/Lab
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </article>
-
-      <br />
-      <br />
-      <article>
-        <h1 class="center">
-          Associate of Applied Science: Information Technology & Networking
-        </h1>
-        <br />
-        <div class="center">
-          <p>College: DeVry University</p>
-          <p>Status: In Progress</p>
-          <p>GPA: 4.0</p>
-        </div>
-        <div class="center">
-          <table>
-            <caption align="bottom"></caption>
-            <colgroup>
-              <col class="class" />
-              <col class="grade" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th scope="col">Class</th>
-                <th scope="col">Grade</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td scope="col">
-                  CEIS101-The Internet of Things
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  CEIS106-Introduction to Operating Systems
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  CEIS110-Introduction to Programming
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  CEIS114-Introduction to Digital Devices
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-              <tr>
-                <td scope="col">
-                  CEIS150-Programming with Objects
-                </td>
-                <td scope="col" class="ctrGrade">A</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </article>
-    </section>
-    <section id="projects">
-      <br />
-      <h1 class="center">Notable Projects:</h1>
-      <article>
-
-        <br />
-        <div id="CEIS101FinalProject" class="center">
-          <div class="gallery-container" id="gallery1-container">
-            <p>
-              CEIS101-The Internet of Things Final Project.
-              <button class="showGalleryBtn" data-target="#gallery1">Show Project</button></p>
-            <div id="gallery1" class="gallery gone">
-              <div class="gallery-inner">
-                <img src="images/CEIS101 Final Project Juarez/Slide1.JPG" alt="Slide 1">
-                <img src="images/CEIS101 Final Project Juarez/Slide2.JPG" alt="Slide 2">
-                <img src="images/CEIS101 Final Project Juarez/Slide3.JPG" alt="Slide 3">
-                <img src="images/CEIS101 Final Project Juarez/Slide4.JPG" alt="Slide 4">
-                <img src="images/CEIS101 Final Project Juarez/Slide5.JPG" alt="Slide 5">
-                <img src="images/CEIS101 Final Project Juarez/Slide6.JPG" alt="Slide 6">
-                <img src="images/CEIS101 Final Project Juarez/Slide7.JPG" alt="Slide 7">
-                <img src="images/CEIS101 Final Project Juarez/Slide8.JPG" alt="Slide 8">
-                <img src="images/CEIS101 Final Project Juarez/Slide9.JPG" alt="Slide 9">
-                <img src="images/CEIS101 Final Project Juarez/Slide10.JPG" alt="Slide 10">
-                <img src="images/CEIS101 Final Project Juarez/Slide11.JPG" alt="Slide 11">
-                <img src="images/CEIS101 Final Project Juarez/Slide12.JPG" alt="Slide 12">
-                <img src="images/CEIS101 Final Project Juarez/Slide13.JPG" alt="Slide 13">
-                <img src="images/CEIS101 Final Project Juarez/Slide14.JPG" alt="Slide 14">
-                <img src="images/CEIS101 Final Project Juarez/Slide15.JPG" alt="Slide 15">
-                <img src="images/CEIS101 Final Project Juarez/Slide16.JPG" alt="Slide 16">
-                <img src="images/CEIS101 Final Project Juarez/Slide17.JPG" alt="Slide 17">
-                <img src="images/CEIS101 Final Project Juarez/Slide18.JPG" alt="Slide 18">
-                <img src="images/CEIS101 Final Project Juarez/Slide19.JPG" alt="Slide 19">
-                <img src="images/CEIS101 Final Project Juarez/Slide20.JPG" alt="Slide 20">
-                <img src="images/CEIS101 Final Project Juarez/Slide21.JPG" alt="Slide 21">
-                <img src="images/CEIS101 Final Project Juarez/Slide22.JPG" alt="Slide 22">
-                <img src="images/CEIS101 Final Project Juarez/Slide23.JPG" alt="Slide 23">
-                <img src="images/CEIS101 Final Project Juarez/Slide24.JPG" alt="Slide 24">
-                <img src="images/CEIS101 Final Project Juarez/Slide25.JPG" alt="Slide 25">
-                <img src="images/CEIS101 Final Project Juarez/Slide26.JPG" alt="Slide 26">
-                <img src="images/CEIS101 Final Project Juarez/Slide27.JPG" alt="Slide 27">
-                <img src="images/CEIS101 Final Project Juarez/Slide28.JPG" alt="Slide 28">
-                <img src="images/CEIS101 Final Project Juarez/Slide29.JPG" alt="Slide 29">
-                <img src="images/CEIS101 Final Project Juarez/Slide30.JPG" alt="Slide 30">
-              </div>
-            </div>
-          </div>
-
-        </div>
-        <div id="CEIS106FinalProject" class="center">
-          <div class="gallery-container" id="gallery2-container">
-            <p>
-              CEIS106-Introduction to Operating Systems Final Project.
-              <button class="showGalleryBtn" data-target="#gallery2">Show Project</button></p>
-            <div id="gallery2" class="gallery gone">
-              <div class="gallery-inner">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide1.JPG" alt="Slide 1">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide2.JPG" alt="Slide 2">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide3.JPG" alt="Slide 3">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide4.JPG" alt="Slide 4">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide5.JPG" alt="Slide 5">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide6.JPG" alt="Slide 6">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide7.JPG" alt="Slide 7">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide8.JPG" alt="Slide 8">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide9.JPG" alt="Slide 9">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide10.JPG" alt="Slide 10">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide11.JPG" alt="Slide 11">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide12.JPG" alt="Slide 12">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide13.JPG" alt="Slide 13">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide14.JPG" alt="Slide 14">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide15.JPG" alt="Slide 15">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide16.JPG" alt="Slide 16">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide17.JPG" alt="Slide 17">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide18.JPG" alt="Slide 18">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide19.JPG" alt="Slide 19">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide20.JPG" alt="Slide 20">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide21.JPG" alt="Slide 21">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide22.JPG" alt="Slide 22">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide23.JPG" alt="Slide 23">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide24.JPG" alt="Slide 24">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide25.JPG" alt="Slide 25">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide26.JPG" alt="Slide 26">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide27.JPG" alt="Slide 27">
-                <img src="images/CEIS106 Final Course Project Brandon Juarez/Slide28.JPG" alt="Slide 28">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div id="CEIS110FinalProject" class="center">
-          <div class="gallery-container" id="gallery3-container">
-            <p>
-              CEIS110-Introduction to Programming Final Project
-              <button class="showGalleryBtn" data-target="#gallery3">Show Project</button></p>
-            <div id="gallery3" class="gallery gone">
-              <div class="gallery-inner">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide1.JPG" alt="Slide 1">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide2.JPG" alt="Slide 2">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide3.JPG" alt="Slide 3">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide4.JPG" alt="Slide 4">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide5.JPG" alt="Slide 5">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide6.JPG" alt="Slide 6">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide7.JPG" alt="Slide 7">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide8.JPG" alt="Slide 8">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide9.JPG" alt="Slide 9">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide10.JPG" alt="Slide 10">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide11.JPG" alt="Slide 11">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide12.JPG" alt="Slide 12">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide13.JPG" alt="Slide 13">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide14.JPG" alt="Slide 14">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide15.JPG" alt="Slide 15">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide16.JPG" alt="Slide 16">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide17.JPG" alt="Slide 17">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide18.JPG" alt="Slide 18">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide19.JPG" alt="Slide 19">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide20.JPG" alt="Slide 20">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide21.JPG" alt="Slide 21">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide22.JPG" alt="Slide 22">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide23.JPG" alt="Slide 23">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide24.JPG" alt="Slide 24">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide25.JPG" alt="Slide 25">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide26.JPG" alt="Slide 26">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide27.JPG" alt="Slide 27">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide28.JPG" alt="Slide 28">
-                <img src="images/CEIS110 Course Final Project Juarez/Slide29.JPG" alt="Slide 29">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div id="CEIS114FinalProject" class="center">
-          <div class="gallery-container" id="gallery4-container">
-            <p>
-              CEIS114-Introduction to Digital Devices Final Project
-              <button class="showGalleryBtn" data-target="#gallery4">Show Project</button></p>
-            <div id="gallery4" class="gallery gone">
-              <div class="gallery-inner">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide1.JPG" alt="Slide 1">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide2.JPG" alt="Slide 2">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide3.JPG" alt="Slide 3">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide4.JPG" alt="Slide 4">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide5.JPG" alt="Slide 5">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide6.JPG" alt="Slide 6">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide7.JPG" alt="Slide 7">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide8.JPG" alt="Slide 8">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide9.JPG" alt="Slide 9">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide10.JPG" alt="Slide 10">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide11.JPG" alt="Slide 11">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide12.JPG" alt="Slide 12">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide13.JPG" alt="Slide 13">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide14.JPG" alt="Slide 14">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide15.JPG" alt="Slide 15">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide16.JPG" alt="Slide 16">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide17.JPG" alt="Slide 17">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide18.JPG" alt="Slide 18">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide19.JPG" alt="Slide 19">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide20.JPG" alt="Slide 20">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide21.JPG" alt="Slide 21">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide22.JPG" alt="Slide 22">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide23.JPG" alt="Slide 23">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide24.JPG" alt="Slide 24">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide25.JPG" alt="Slide 25">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide26.JPG" alt="Slide 26">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide27.JPG" alt="Slide 27">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide28.JPG" alt="Slide 28">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide29.JPG" alt="Slide 29">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide30.JPG" alt="Slide 30">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide31.JPG" alt="Slide 31">
-                <img src="images/CEIS114 Course Final Project Juarez/Slide32.JPG" alt="Slide 32">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div id="CEIS150FinalProject" class="center">
-          <div class="gallery-container" id="gallery5-container">
-            <p>
-              CEIS150-Programming with Objects
-              <button class="showGalleryBtn" data-target="#gallery5">Show Project</button></p>
-            <div id="gallery5" class="gallery gone">
-              <div class="gallery-inner">           
-                <img src="images/CEIS150 Course Final Project Juarez/Slide1.JPG" alt="Slide 1">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide2.JPG" alt="Slide 2">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide3.JPG" alt="Slide 3">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide4.JPG" alt="Slide 4">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide5.JPG" alt="Slide 5">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide6.JPG" alt="Slide 6">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide7.JPG" alt="Slide 7">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide8.JPG" alt="Slide 8">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide9.JPG" alt="Slide 9">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide10.JPG" alt="Slide 10">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide11.JPG" alt="Slide 11">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide12.JPG" alt="Slide 12">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide13.JPG" alt="Slide 13">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide14.JPG" alt="Slide 14">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide15.JPG" alt="Slide 15">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide16.JPG" alt="Slide 16">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide17.JPG" alt="Slide 17">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide18.JPG" alt="Slide 18">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide19.JPG" alt="Slide 19">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide20.JPG" alt="Slide 20">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide21.JPG" alt="Slide 21">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide22.JPG" alt="Slide 22">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide23.JPG" alt="Slide 23">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide24.JPG" alt="Slide 24">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide25.JPG" alt="Slide 25">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide26.JPG" alt="Slide 26">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide27.JPG" alt="Slide 27">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide28.JPG" alt="Slide 28">
-                <img src="images/CEIS150 Course Final Project Juarez/Slide29.JPG" alt="Slide 29">
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-    </section>
-    <section id="contact">
-
-      <div class="center">
-        <h1 class="center">Contact info</h1><br>
-        <p>Phone: 816-294-3541</p>
-        <p>email: juarezb312@gmail.com</p>
-      </div>
-    </section>
-    <footer>
-      <p>Copyright © 2024 All Rights Reserved</p>
-    </footer>
-  </div>
-</body>
-
+  </body>
 </html>
